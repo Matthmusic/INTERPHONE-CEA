@@ -4,7 +4,7 @@
   "app": {
     "id": "interphone-cea",
     "name": "Interphone CEA",
-    "version": "1.0.18",
+    "version": "1.0.19",
     "description": {
       "short": "Interphone du bureau : appeler un collègue d'une touche, voir qui est disponible",
       "long": "Interphone CEA transforme Mumble en interphone de bureau. Chaque collègue a sa touche sur un petit clavier : on la maintient, on parle, seul ce collègue entend. Une mini-fenêtre près de l'horloge montre qui est disponible, occupé, en réunion ou absent, et les appels vers quelqu'un d'indisponible sont bloqués. L'installeur installe Mumble si besoin, règle tout seul les touches et le serveur, passe en « En réunion » pendant les visios Teams et se lance avec Windows."
@@ -72,9 +72,22 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.18.exe"
+    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.19.exe"
   },
   "changelog": {
+    "1.0.19": {
+      "date": "2026-12-21",
+      "changes": [
+        "« X te parle » : bandeau, ligne en surbrillance et notification",
+        "Appels manqués : notés quand on t'appelle et que tu es en réunion, absent, hors ligne…",
+        "Touche « Répondre » (facultative) : parle à la dernière personne qui t'a parlé",
+        "Alerte quand le micro est coupé ou à 0 dans Windows",
+        "Statut minuté : Occupé pendant 30 min, 1 h, 2 h, puis retour à Disponible",
+        "Volume de chaque collègue (fenêtre Son)",
+        "Teams : détection de la visio corrigée (« En réunion » automatique)",
+        "Administration : tableau de bord, mise à jour de tous les postes, test silencieux d'un poste"
+      ]
+    },
     "1.0.18": {
       "date": "2026-12-21",
       "changes": [
