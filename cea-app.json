@@ -4,7 +4,7 @@
   "app": {
     "id": "interphone-cea",
     "name": "Interphone CEA",
-    "version": "1.0.15",
+    "version": "1.0.16",
     "description": {
       "short": "Interphone du bureau : appeler un collègue d'une touche, voir qui est disponible",
       "long": "Interphone CEA transforme Mumble en interphone de bureau. Chaque collègue a sa touche sur un petit clavier : on la maintient, on parle, seul ce collègue entend. Une mini-fenêtre près de l'horloge montre qui est disponible, occupé, en réunion ou absent, et les appels vers quelqu'un d'indisponible sont bloqués. L'installeur installe Mumble si besoin, règle tout seul les touches et le serveur, passe en « En réunion » pendant les visios Teams et se lance avec Windows."
@@ -72,9 +72,15 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.15.exe"
+    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.16.exe"
   },
   "changelog": {
+    "1.0.16": {
+      "date": "2026-12-21",
+      "changes": [
+        "Choix du micro et des haut-parleurs directement dans l'interphone (lien « Son »), avec test du micro et son test"
+      ]
+    },
     "1.0.15": {
       "date": "2026-12-21",
       "changes": [
