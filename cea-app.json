@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "version": "1.0.0",
+  "app": {
+    "id": "interphone-cea",
+    "name": "Interphone CEA",
+    "version": "1.0.3",
+    "description": {
+      "short": "Interphone du bureau : appeler un collègue d'une touche, voir qui est disponible",
+      "long": "Interphone CEA transforme Mumble en interphone de bureau. Chaque collègue a sa touche sur un petit clavier : on la maintient, on parle, seul ce collègue entend. Une mini-fenêtre près de l'horloge montre qui est disponible, occupé, en réunion ou absent, et les appels vers quelqu'un d'indisponible sont bloqués. L'installeur installe Mumble si besoin, règle tout seul les touches et le serveur, passe en « En réunion » pendant les visios Teams et se lance avec Windows."
+    }
+  },
+  "resources": {
+    "logo": {
+      "path": "ico/interphone.png",
+      "url": "https://raw.githubusercontent.com/Matthmusic/INTERPHONE-CEA/main/ico/interphone.png"
+    },
+    "icon": {
+      "path": "ico/interphone.ico",
+      "url": "https://raw.githubusercontent.com/Matthmusic/INTERPHONE-CEA/main/ico/interphone.ico"
+    }
+  },
+  "detection": {
+    "windows": {
+      "files": [
+        {
+          "path": "%LOCALAPPDATA%\\Programs\\interphone-cea\\Interphone CEA.exe",
+          "description": "Installation par utilisateur"
+        }
+      ],
+      "directories": [
+        {
+          "path": "%APPDATA%\\Interphone CEA",
+          "description": "Réglages de l'utilisateur"
+        }
+      ],
+      "registry": [
+        {
+          "key": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+          "description": "Clé d'installation Windows (Interphone CEA)"
+        }
+      ]
+    },
+    "priority": "files"
+  },
+  "metadata": {
+    "author": {
+      "name": "Matthmusic",
+      "url": "https://github.com/Matthmusic"
+    },
+    "category": "Communication",
+    "tags": [
+      "interphone",
+      "mumble",
+      "bureau",
+      "communication",
+      "statuts",
+      "teams"
+    ],
+    "repository": {
+      "type": "github",
+      "url": "https://github.com/Matthmusic/INTERPHONE-CEA",
+      "branch": "main"
+    },
+    "license": "MIT",
+    "compatibility": {
+      "os": [
+        "windows"
+      ],
+      "minVersion": "Windows 10"
+    }
+  },
+  "installation": {
+    "type": "installer",
+    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.3.exe"
+  },
+  "changelog": {
+    "1.0.3": {
+      "date": "2026-12-21",
+      "changes": [
+        "Première version sur le CEA AppStore",
+        "Assistant : choisir son prénom, ranger son clavier (touches au choix), tester chaque touche",
+        "Mini-fenêtre : statuts en direct, appel au micro, Dispo / Pas dispo",
+        "Appels bloqués vers En réunion, Absent et Hors bureau",
+        "En réunion automatiquement pendant une visio Teams",
+        "Installe Mumble si besoin, se lance avec Windows, garde les réglages aux mises à jour",
+        "Panneau Administration pour l'administrateur"
+      ]
+    }
+  }
+}
