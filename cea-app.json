@@ -4,7 +4,7 @@
   "app": {
     "id": "interphone-cea",
     "name": "Interphone CEA",
-    "version": "1.0.27",
+    "version": "1.0.28",
     "description": {
       "short": "Interphone du bureau : appeler un collègue d'une touche, voir qui est disponible",
       "long": "Interphone CEA transforme Mumble en interphone de bureau. Chaque collègue a sa touche sur un petit clavier : on la maintient, on parle, seul ce collègue entend. Une mini-fenêtre près de l'horloge montre qui est disponible, occupé, en réunion ou absent, et les appels vers quelqu'un d'indisponible sont bloqués. L'installeur installe Mumble si besoin, règle tout seul les touches et le serveur, passe en « En réunion » pendant les visios Teams et se lance avec Windows."
@@ -72,9 +72,22 @@
   },
   "installation": {
     "type": "installer",
-    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.27.exe"
+    "downloadUrl": "https://github.com/Matthmusic/INTERPHONE-CEA/releases/latest/download/Interphone-CEA-Setup-1.0.28.exe"
   },
   "changelog": {
+    "1.0.28": {
+      "date": "2026-12-22",
+      "changes": [
+        "Les blocages et les mises à jour demandés par l'administrateur arrivent maintenant à coup sûr sur chaque poste",
+        "L'installateur ferme l'interphone tout seul, sans poser de question",
+        "Deux touches tenues ensemble : on ne parle plus qu'à une seule personne, la dernière appuyée",
+        "Mini-fenêtre : plus de clics perdus, et le micro se coupe toujours quand on relâche",
+        "Teams : on ne reste plus bloqué « En réunion » si l'interphone redémarre pendant la visio",
+        "Statut minuté : le retour à « Disponible » n'est plus oublié en cas de coupure réseau",
+        "« Untel ne t'entend pas » s'affiche en notification quand la mini-fenêtre est fermée",
+        "Mise à jour demandée par l'administrateur : sans fenêtre ni question"
+      ]
+    },
     "1.0.27": {
       "date": "2026-12-22",
       "changes": [
